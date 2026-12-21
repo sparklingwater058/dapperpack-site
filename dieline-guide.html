@@ -8,9 +8,9 @@
 <link rel="canonical" href="https://dapperpack.com/dieline-guide.html">
 <meta name="theme-color" content="#8E1B2A">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/source-serif-4-600-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/css/site.css?v=fdad6ffea3">
-<script src="assets/js/motion.js?v=35ffd58e37" defer></script>
-<script src="assets/js/site.js?v=1f23f75200" defer></script>
+<link rel="preload" href="assets/fonts/source-serif-4-600-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/css/site.css?v=6401c0c104">
+<script src="assets/js/motion.js?v=9b4569b695" defer></script>
+<script src="assets/js/site.js?v=7ac924aa7a" defer></script>
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dapper Pack">
@@ -18,7 +18,12 @@
 <meta property="og:description" content="Product dimensions, quantity, finishing and artwork preparation — everything needed to quote a box and draw its dieline.">
 <meta property="og:url" content="https://dapperpack.com/dieline-guide.html">
 <meta property="og:image" content="https://dapperpack.com/assets/img/og-dieline-guide.jpg">
+<meta property="og:image:alt" content="Dapper Pack card: a concept rendering of an unprinted carton and a steel ruler, with the headline “What to send us”.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dieline and artwork guide — what to send for a packaging quote">
+<meta name="twitter:description" content="Product dimensions, quantity, finishing and artwork preparation — everything needed to quote a box and draw its dieline.">
+<meta name="twitter:image" content="https://dapperpack.com/assets/img/og-dieline-guide.jpg">
+<meta name="twitter:image:alt" content="Dapper Pack card: a concept rendering of an unprinted carton and a steel ruler, with the headline “What to send us”.">
 
 <script type="application/ld+json">
 {
@@ -30,7 +35,7 @@
       "name": "Do you charge for the dieline?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Structural design and the dieline are drawn at no charge, before you commit to a production run."
+        "text": "No — structural design and the dieline are drawn at no charge."
       }
     },
     {
@@ -38,7 +43,7 @@
       "name": "What is the minimum order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 units per design and per size. Small runs and limited editions are workable."
+        "text": "500 units per design and per size."
       }
     },
     {
@@ -46,23 +51,39 @@
       "name": "How long does a sample take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "White sample free, out in 7 days. A printed production sample is ready in 10 days, about US$100 per structure, refunded against orders over 10,000 units; you cover the courier. Special materials and finishes can take longer."
+        "text": "Free white sample, dispatched within 7 days after we have confirmed the dimensions and structure needed (courier charges apply); longer for special materials or finishes. A printed production sample is about US$100 per structure; ask us to confirm the price and lead time for your job."
       }
     },
     {
       "@type": "Question",
-      "name": "How quickly will I get a quote?",
+      "name": "How fast is a quote?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Within three working days of receiving your dimensions, quantity and finishing. The dieline comes with the quote."
+        "text": "We reply within three working days of receiving your enquiry. Once the specification is complete — product dimensions, quantity, finishing and board — the quote and dieline follow within three working days. Working days are Monday–Friday, China Standard Time (UTC+8), excluding public holidays observed in mainland China."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you work from an existing dieline?",
+      "name": "Can you work from our existing dieline?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Send the dieline you have and we will work from it, or adjust the structure where it fights the board or the packing line."
+        "text": "Yes — send it and we will work from it, or adjust it where it does not suit the board or your packing line."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What bleed do you need on artwork?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3 mm beyond the cut line, with type and fine lines kept clear of fold lines. If you have print-ready files, include the dieline on its own layer, marked as cut and fold lines."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you print from a PDF with spot colours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send vector PDF or AI with fonts outlined and images at final size, and name each spot colour as a separate swatch with the reference you want us to match."
       }
     }
   ]
@@ -72,16 +93,22 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://dapperpack.com/#organization",
   "name": "Dapper Pack",
   "alternateName": "澄彩",
   "legalName": "Dongguan Chengcai Packaging Co., Ltd.",
   "url": "https://dapperpack.com/",
-  "logo": "https://dapperpack.com/assets/img/mark-square.svg",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://dapperpack.com/assets/img/mark-square.svg",
+    "width": 480,
+    "height": 460
+  },
   "email": "scott@dapperpack.com",
   "description": "Packaging manufacturer making folding cartons, corrugated cartons, rigid boxes, book-style and drawer boxes — from 500 units to millions a month.",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Bldg 3, 1–2F, Yumingxin Industrial Park, Tangxia",
+    "streetAddress": "Room 102, Building 3, No. 189 Jiangyuan Road, Tangxia",
     "addressLocality": "Dongguan",
     "addressRegion": "Guangdong",
     "addressCountry": "CN"
@@ -94,7 +121,52 @@
       "en",
       "zh"
     ]
-  }
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "United Kingdom"
+    },
+    {
+      "@type": "Country",
+      "name": "Australia"
+    },
+    {
+      "@type": "Country",
+      "name": "New Zealand"
+    }
+  ],
+  "knowsAbout": [
+    "Folding cartons",
+    "Corrugated cartons",
+    "Rigid boxes",
+    "Book-style boxes",
+    "Drawer boxes",
+    "Carton manufacturing",
+    "Packaging printing",
+    "White samples",
+    "Printed samples"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://dapperpack.com/dieline-guide.html#webpage",
+  "url": "https://dapperpack.com/dieline-guide.html",
+  "name": "What to send us",
+  "description": "What to send for a packaging quote: dimensions, quantity, finishing, and artwork with bleed and spot colours. Dielines are drawn at no charge.",
+  "isPartOf": {
+    "@id": "https://dapperpack.com/#website"
+  },
+  "publisher": {
+    "@id": "https://dapperpack.com/#organization"
+  },
+  "about": {
+    "@id": "https://dapperpack.com/#organization"
+  },
+  "inLanguage": "en"
 }
 </script>
 </head>
@@ -153,6 +225,14 @@
         the dimensions and a rough idea are enough to start — and the dieline comes back with the
         price.
       </p>
+      <div class="note factblock">
+        <strong>In short.</strong> To price a box, send the product dimensions (length, width and
+        height, in mm or inches), the quantity and any finishing you have in mind. If you have
+        print-ready artwork, send vector PDF or AI with fonts outlined, 3 mm bleed beyond the cut
+        line, and the dieline on its own layer. Dielines are drawn at no charge; we reply within
+        three working days, and the quote and dieline follow within three working days of a
+        complete specification.
+      </div>
     </div>
   </div>
 
@@ -176,6 +256,40 @@
             A photograph of the product next to a ruler is often faster than a written
             specification.
           </p>
+
+          <figure class="hero__figure measure">
+            <div class="measure__stage">
+              <img src="assets/img/dieline-measuring.webp?v=c7f93e8965" srcset="assets/img/resp/dieline-measuring-512.webp?v=35fede6c37 512w, assets/img/resp/dieline-measuring-768.webp?v=620d7a5108 768w, assets/img/resp/dieline-measuring-1024.webp?v=4c6ad0105d 1024w" sizes="(max-width: 24rem) 100vw, (max-width: 46rem) calc(100vw - 2rem), (max-width: 56rem) calc(50vw - 1rem), 500px" width="1024" height="768" loading="lazy"
+                   alt="Concept rendering of an unprinted carton with a steel ruler laid along its front edge, with length, width and height arrows added. Illustration, not a specification.">
+              <!-- 尺寸标注（矢量为后制图层，不由图像模型画数字/箭头）：viewBox=1024×768 与图片像素 1:1，
+                   叠在图片正上方随容器等比缩放；无 JS / 打印均可见（打印时此图不再被隐藏）。图片二进制未改。 -->
+              <svg class="measure__overlay" viewBox="0 0 1024 768" aria-hidden="true" focusable="false">
+            <g>
+              <path class="dim-halo" d="M203 155 L136 155 M205 566 L138 566 M146.1 172 L147.9 549 M136 155 L156 155 M138 566 L158 566"/>
+              <path class="dim-line" d="M203 155 L136 155 M205 566 L138 566 M146.1 172 L147.9 549"/>
+              <path class="dim-tick" d="M136 155 L156 155 M138 566 L158 566"/>
+              <path class="dim-head" d="M146 155 L137.1 175 L155.1 175 Z M148 566 L138.9 546 L156.9 546 Z"/>
+              <text class="dim-label" x="131" y="374" text-anchor="end">Height</text>
+            </g>
+            <g>
+              <path class="dim-halo" d="M205 566 L170.1 604.5 M302 654 L267.1 692.5 M189.4 608.5 L261.2 673.7 M170.1 604.5 L183.5 589.7 M267.1 692.5 L280.5 677.7"/>
+              <path class="dim-line" d="M205 566 L170.1 604.5 M302 654 L267.1 692.5 M189.4 608.5 L261.2 673.7"/>
+              <path class="dim-tick" d="M170.1 604.5 L183.5 589.7 M267.1 692.5 L280.5 677.7"/>
+              <path class="dim-head" d="M176.8 597.1 L185.5 617.2 L197.6 603.9 Z M273.8 685.1 L252.9 678.3 L265 665 Z"/>
+              <text class="dim-label" x="34" y="654" text-anchor="start">Width</text>
+            </g>
+            <g>
+              <path class="dim-halo" d="M326.9 704.8 L595.3 663.9 M311.6 717.3 L308.6 697.5 M613.6 671.3 L610.6 651.5"/>
+              <path class="dim-line" d="M326.9 704.8 L595.3 663.9"/>
+              <path class="dim-tick" d="M311.6 717.3 L308.6 697.5 M613.6 671.3 L610.6 651.5"/>
+              <path class="dim-head" d="M310.1 707.4 L331.3 713.3 L328.5 695.5 Z M612.1 661.4 L593.7 673.3 L591 655.5 Z"/>
+              <text class="dim-label" x="463" y="739" text-anchor="middle">Length</text>
+            </g>
+              </svg>
+            </div>
+            <figcaption>A carton and a steel ruler — length, width and height, in millimetres or inches.
+              </figcaption>
+          </figure>
         </div>
         <div>
           <p class="eyebrow">The artwork</p>
@@ -213,73 +327,69 @@
       </div>
 
       <figure class="eng">
-        <svg class="dieline-svg" xmlns="http://www.w3.org/2000/svg" viewBox="118 202 857 416" role="img" aria-labelledby="ttl dsc">
-  <title id="ttl">Reverse tuck-end carton — dieline</title>
-  <desc id="dsc">Flat dieline of a reverse tuck-end carton (top and bottom tucks close from opposite panels): four named panels (back, side, front, side), a glue flap, one tuck flap with shoulders on the front panel, four dust flaps on the two side panels, a bleed outline, dimension lines and a legend for cut lines, folds, bleed and print area.</desc>
-  <g transform="translate(300.0,306.0)">
-  <g id="dl-bleed" class="dl-step" style="--dl-delay:0.00s">
-  <rect x="-22.0" y="-26.0" width="444.0" height="190.0" fill="none" stroke="#857678" stroke-width="1" stroke-dasharray="3 4"/>
-  <g id="dl-dust" class="dl-step" style="--dl-delay:0.90s">
-  <path d="M 110.0 0.0 L 110.0 -50.0 L 202.0 -50.0 L 202.0 0.0" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="2"/>
-  <path d="M 110.0 158.0 L 110.0 208.0 L 202.0 208.0 L 202.0 158.0" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="2"/>
-  <path d="M 318.0 0.0 L 318.0 -50.0 L 410.0 -50.0 L 410.0 0.0" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="2"/>
-  <path d="M 318.0 158.0 L 318.0 208.0 L 410.0 208.0 L 410.0 158.0" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="2"/>
-  <g id="dl-tuck" class="dl-step" style="--dl-delay:1.20s">
-  <path id="tuckflap" d="M 208.0 0.0 L 208.0 -14.0 Q 208.0 -20.0 213.0 -20.0 L 307.0 -20.0 Q 312.0 -20.0 312.0 -14.0 L 312.0 0.0 Z" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="2"/>
-  <g id="dl-tuck2" class="dl-step" style="--dl-delay:1.50s">
-  <path d="M 0.0 158.0 L 0.0 172.0 Q 0.0 178.0 5.0 178.0 L 99.0 178.0 Q 104.0 178.0 104.0 172.0 L 104.0 158.0 Z" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="2"/>
-  <g id="dl-glue" class="dl-step" style="--dl-delay:1.80s">
-  <polygon points="0.0,20.0 -16.0,38.0 -16.0,120.0 0.0,138.0" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="2"/>
-  <g id="dl-panels" class="dl-step" style="--dl-delay:0.30s">
-  <rect x="0.0" y="0.0" width="416.0" height="158.0" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="2.4"/>
-  <g id="dl-creases" class="dl-step" style="--dl-delay:0.60s">
-  <line x1="104.0" y1="0.0" x2="104.0" y2="158.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
-  <line x1="208.0" y1="0.0" x2="208.0" y2="158.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
-  <line x1="312.0" y1="0.0" x2="312.0" y2="158.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
-  <g id="dl-labels" class="dl-plain" style="--dl-delay:2.10s">
-  <text x="52.0" y="78.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#857678" text-anchor="middle">1</text>
-  <text x="52.0" y="100.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="500" fill="#857678" text-anchor="middle">back</text>
-  <text x="156.0" y="78.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#857678" text-anchor="middle">2</text>
-  <text x="156.0" y="100.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="500" fill="#857678" text-anchor="middle">side</text>
-  <text x="260.0" y="78.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#857678" text-anchor="middle">3</text>
-  <text x="260.0" y="100.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="500" fill="#857678" text-anchor="middle">front</text>
-  <text x="364.0" y="78.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#857678" text-anchor="middle">4</text>
-  <text x="364.0" y="100.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="500" fill="#857678" text-anchor="middle">side</text>
-  <g id="dl-leaders" class="dl-plain" style="--dl-delay:2.40s">
-  <circle cx="118.0" cy="-38.0" r="2.6" fill="#8E1B2A"/><path d="M 118.0 -38.0 L 26.0 -76.0" fill="none" stroke="#857678" stroke-width="1"/><text x="18.0" y="-71.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="end">dust flap 50 mm</text>
-  <circle cx="294.0" cy="-10.0" r="2.6" fill="#8E1B2A"/><path d="M 294.0 -10.0 L 408.0 -26.0" fill="none" stroke="#857678" stroke-width="1"/><text x="416.0" y="-21.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="start">tuck flap 20 mm</text>
-  <circle cx="-12.0" cy="118.0" r="2.6" fill="#8E1B2A"/><path d="M -12.0 118.0 L -56.0 216.0" fill="none" stroke="#857678" stroke-width="1"/><text x="-64.0" y="220.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="end">glue flap 16 mm</text>
-  <g id="dl-dims" class="dl-plain" style="--dl-delay:2.70s">
-  <line x1="0.0" y1="256.0" x2="416.0" y2="256.0" stroke="#857678" stroke-width="1"/><path d="M 0.0 256.0 l 9 -3.5 l 0 7 z" fill="#857678"/><line x1="0.0" y1="249.0" x2="0.0" y2="263.0" stroke="#857678" stroke-width="1"/><path d="M 416.0 256.0 l -9 -3.5 l 0 7 z" fill="#857678"/><line x1="416.0" y1="249.0" x2="416.0" y2="263.0" stroke="#857678" stroke-width="1"/><text x="208.0" y="248.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="middle">unfolded width = 4 x 104 + glue flap</text>
-  <line x1="104.0" y1="-40.0" x2="208.0" y2="-40.0" stroke="#857678" stroke-width="1"/><path d="M 104.0 -40.0 l 9 -3.5 l 0 7 z" fill="#857678"/><line x1="104.0" y1="-47.0" x2="104.0" y2="-33.0" stroke="#857678" stroke-width="1"/><path d="M 208.0 -40.0 l -9 -3.5 l 0 7 z" fill="#857678"/><line x1="208.0" y1="-47.0" x2="208.0" y2="-33.0" stroke="#857678" stroke-width="1"/><text x="156.0" y="-48.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="middle">panel 104 mm</text>
-  <line x1="-38.0" y1="0.0" x2="-38.0" y2="158.0" stroke="#857678" stroke-width="1"/><path d="M -38.0 0.0 l -3.5 9 l 7 0 z" fill="#857678"/><line x1="-45.0" y1="0.0" x2="-31.0" y2="0.0" stroke="#857678" stroke-width="1"/><path d="M -38.0 158.0 l -3.5 -9 l 7 0 z" fill="#857678"/><line x1="-45.0" y1="158.0" x2="-31.0" y2="158.0" stroke="#857678" stroke-width="1"/><text x="-46.0" y="79.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="middle" transform="rotate(-90 -46.0 79.0)">panel height 158 mm</text>
-  <g id="dl-legend" class="dl-plain" style="--dl-delay:3.00s">
-  <line x1="0.0" y1="284.0" x2="44.0" y2="284.0" stroke="#8E1B2A" stroke-width="2.4"/>
-  <text x="52.0" y="288.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="start">Cut line</text>
-  <line x1="180.0" y1="284.0" x2="224.0" y2="284.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
-  <text x="232.0" y="288.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="start">Fold / crease</text>
-  <line x1="390.0" y1="284.0" x2="434.0" y2="284.0" stroke="#857678" stroke-width="1" stroke-dasharray="3 4"/>
-  <text x="442.0" y="288.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="start">Bleed</text>
-  <rect x="546.0" y="277.0" width="44" height="14" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="1.3"/>
-  <text x="598.0" y="288.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="start">Print area</text>
-  </g>
-  </g>
-  </g>
-  </g>
-  </g>
-  </g>
-  </g>
-  </g>
-  </g>
-  </g>
-  </g>
-  </g>
-</svg>
+                                <svg class="dieline-svg" xmlns="http://www.w3.org/2000/svg" viewBox="-189.81 -156.92 841.1 500.86" width="841" height="501" role="img" aria-labelledby="ttl dsc">
+          <title id="ttl">Reverse tuck-end carton — dieline</title>
+          <desc id="dsc">Flat dieline of a reverse tuck-end carton in example millimetres: four named body panels (back, side, front, side), a glue flap, a top lid panel hinged on the front panel and a bottom lid panel hinged on the back panel, each ending in a rounded 20 mm tuck tongue; four dust flaps on the two side panels; a 3 mm bleed outline around the cut silhouette, dimension lines and a legend for cut lines, folds, bleed and print area.</desc>
+          <g transform="translate(0.00,0.00)">
+          <g id="dl-bleed" class="dl-step" style="--dl-delay:0.00s">
+          <path d="M 107.00 203.24 L 114.10 210.32 L 114.85 210.77 L 115.71 210.99 L 164.00 211.00 L 164.87 210.87 L 165.67 210.49 L 166.12 210.12 L 174.12 202.12 L 174.65 201.41 L 174.94 200.59 L 175.00 200.00 L 175.00 161.00 L 281.00 161.00 L 281.00 200.00 L 281.06 200.59 L 281.35 201.41 L 281.88 202.12 L 289.88 210.12 L 290.59 210.65 L 291.41 210.94 L 292.00 211.00 L 340.29 210.99 L 341.15 210.77 L 341.90 210.32 L 350.12 202.12 L 350.49 201.67 L 350.77 201.15 L 350.94 200.59 L 351.00 200.00 L 351.00 161.00 L 352.00 161.00 L 352.59 160.94 L 353.15 160.77 L 353.90 160.32 L 354.32 159.90 L 354.65 159.41 L 354.87 158.87 L 355.00 158.00 L 355.00 0.00 L 354.87 -0.87 L 354.65 -1.41 L 354.32 -1.90 L 353.90 -2.32 L 353.41 -2.65 L 352.59 -2.94 L 352.00 -3.00 L 351.00 -3.00 L 351.00 -42.00 L 350.94 -42.59 L 350.65 -43.41 L 350.12 -44.12 L 342.12 -52.12 L 341.67 -52.49 L 341.15 -52.77 L 340.59 -52.94 L 340.00 -53.00 L 291.71 -52.99 L 290.85 -52.77 L 290.10 -52.32 L 283.00 -45.24 L 283.00 -86.00 L 282.88 -87.89 L 282.66 -89.10 L 282.38 -90.04 L 282.15 -90.62 L 281.72 -91.46 L 281.18 -92.26 L 280.53 -92.98 L 279.77 -93.60 L 278.93 -94.12 L 277.67 -94.63 L 276.75 -94.85 L 276.12 -94.94 L 275.00 -95.00 L 181.00 -95.00 L 180.18 -94.97 L 179.25 -94.85 L 177.97 -94.51 L 177.07 -94.12 L 176.58 -93.84 L 175.79 -93.27 L 175.09 -92.58 L 174.49 -91.80 L 173.85 -90.62 L 173.52 -89.74 L 173.34 -89.10 L 173.12 -87.89 L 173.00 -86.00 L 173.00 -45.24 L 165.90 -52.32 L 165.15 -52.77 L 164.29 -52.99 L 116.00 -53.00 L 115.13 -52.87 L 114.33 -52.49 L 113.88 -52.12 L 105.88 -44.12 L 105.35 -43.41 L 105.06 -42.59 L 105.00 -42.00 L 105.00 -3.00 L 0.00 -3.00 L -0.59 -2.94 L -1.15 -2.77 L -1.67 -2.49 L -2.12 -2.12 L -2.49 -1.67 L -2.77 -1.15 L -2.94 -0.59 L -3.00 0.00 L -3.00 18.86 L -18.24 36.01 L -18.44 36.25 L -18.75 36.79 L -18.86 37.08 L -18.98 37.69 L -19.00 120.00 L -18.98 120.31 L -18.86 120.92 L -18.60 121.49 L -18.24 121.99 L -3.00 139.14 L -3.00 244.00 L -2.96 245.13 L -2.72 246.83 L -2.38 248.04 L -2.00 248.94 L -1.51 249.80 L -0.91 250.58 L -0.21 251.27 L 0.58 251.84 L 1.44 252.30 L 2.33 252.63 L 3.25 252.85 L 4.18 252.97 L 4.87 253.00 L 99.00 253.00 L 99.82 252.97 L 100.75 252.85 L 101.67 252.63 L 102.56 252.30 L 103.42 251.84 L 104.21 251.27 L 104.91 250.58 L 105.72 249.46 L 106.15 248.62 L 106.48 247.74 L 106.72 246.83 L 106.96 245.13 L 107.00 244.00 Z" fill="none" stroke="#857678" stroke-width="1" stroke-dasharray="3 4"/>
+          </g>
+          <g id="dl-panels" class="dl-step" style="--dl-delay:0.30s">
+          <path id="dl-outline" d="M 279.97 -86.83 L 279.90 -87.59 L 279.77 -88.30 L 279.59 -88.94 L 279.36 -89.52 L 279.08 -90.04 L 278.75 -90.50 L 278.37 -90.90 L 277.93 -91.23 L 277.45 -91.51 L 276.91 -91.72 L 276.33 -91.88 L 275.69 -91.97 L 275.00 -92.00 L 181.00 -92.00 L 180.31 -91.97 L 179.67 -91.88 L 179.09 -91.72 L 178.55 -91.51 L 178.07 -91.23 L 177.63 -90.90 L 177.25 -90.50 L 176.92 -90.04 L 176.64 -89.52 L 176.41 -88.94 L 176.23 -88.30 L 176.10 -87.59 L 176.03 -86.83 L 176.00 -86.00 L 176.00 0.00 L 172.00 0.00 L 172.00 -42.00 L 164.00 -50.00 L 116.00 -50.00 L 108.00 -42.00 L 108.00 0.00 L 0.00 0.00 L 0.00 20.00 L -16.00 38.00 L -16.00 120.00 L 0.00 138.00 L 0.00 158.00 L 0.00 244.00 L 0.03 244.83 L 0.10 245.59 L 0.23 246.30 L 0.41 246.94 L 0.64 247.52 L 0.92 248.04 L 1.25 248.50 L 1.63 248.90 L 2.07 249.23 L 2.55 249.51 L 3.09 249.72 L 3.67 249.88 L 4.31 249.97 L 5.00 250.00 L 99.00 250.00 L 99.69 249.97 L 100.33 249.88 L 100.91 249.72 L 101.45 249.51 L 101.93 249.23 L 102.37 248.90 L 102.75 248.50 L 103.08 248.04 L 103.36 247.52 L 103.59 246.94 L 103.77 246.30 L 103.90 245.59 L 103.97 244.83 L 104.00 244.00 L 104.00 158.00 L 108.00 158.00 L 108.00 200.00 L 116.00 208.00 L 164.00 208.00 L 172.00 200.00 L 172.00 158.00 L 284.00 158.00 L 284.00 200.00 L 292.00 208.00 L 340.00 208.00 L 348.00 200.00 L 348.00 158.00 L 352.00 158.00 L 352.00 0.00 L 348.00 0.00 L 348.00 -42.00 L 340.00 -50.00 L 292.00 -50.00 L 284.00 -42.00 L 284.00 0.00 L 280.00 0.00 L 280.00 -86.00 Z" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="2.4"/>
+          </g>
+          <g id="dl-creases" class="dl-step" style="--dl-delay:0.60s">
+          <line x1="104.0" y1="0.0" x2="104.0" y2="158.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <line x1="176.0" y1="0.0" x2="176.0" y2="158.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <line x1="280.0" y1="0.0" x2="280.0" y2="158.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <line x1="176.0" y1="0.0" x2="280.0" y2="0.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <line x1="0.0" y1="158.0" x2="104.0" y2="158.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <line x1="176.0" y1="-72.0" x2="280.0" y2="-72.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <line x1="0.0" y1="230.0" x2="104.0" y2="230.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <line x1="108.0" y1="0.0" x2="172.0" y2="0.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <line x1="108.0" y1="158.0" x2="172.0" y2="158.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <line x1="284.0" y1="0.0" x2="348.0" y2="0.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <line x1="284.0" y1="158.0" x2="348.0" y2="158.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <line x1="0.0" y1="20.0" x2="0.0" y2="138.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          </g>
+          <g id="dl-labels" class="dl-plain" style="--dl-delay:0.90s">
+          <text x="52.0" y="78.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#857678" text-anchor="middle">1</text>
+          <text x="52.0" y="100.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="500" fill="#857678" text-anchor="middle">back</text>
+          <text x="140.0" y="78.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#857678" text-anchor="middle">2</text>
+          <text x="140.0" y="100.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="500" fill="#857678" text-anchor="middle">side</text>
+          <text x="228.0" y="78.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#857678" text-anchor="middle">3</text>
+          <text x="228.0" y="100.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="500" fill="#857678" text-anchor="middle">front</text>
+          <text x="316.0" y="78.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#857678" text-anchor="middle">4</text>
+          <text x="316.0" y="100.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="500" fill="#857678" text-anchor="middle">side</text>
+          </g>
+          <g id="dl-leaders" class="dl-plain" style="--dl-delay:1.20s">
+          <circle cx="126.0" cy="-30.0" r="2.6" fill="#8E1B2A"/><path d="M 126.0 -30.0 L 72.0 -64.0" fill="none" stroke="#857678" stroke-width="1"/><text x="64.0" y="-59.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="end">dust flap 50 mm</text>
+          <circle cx="266.0" cy="-83.0" r="2.6" fill="#8E1B2A"/><path d="M 266.0 -83.0 L 390.0 -98.0" fill="none" stroke="#857678" stroke-width="1"/><text x="398.0" y="-93.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="start">tuck flap 20 mm</text>
+          <circle cx="-10.0" cy="60.0" r="2.6" fill="#8E1B2A"/><path d="M -10.0 60.0 L -62.0 60.0" fill="none" stroke="#857678" stroke-width="1"/><text x="-70.0" y="64.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="end">glue flap 16 mm</text>
+          </g>
+          <g id="dl-dims" class="dl-plain" style="--dl-delay:1.50s">
+          <line x1="-16.0" y1="276.0" x2="352.0" y2="276.0" stroke="#857678" stroke-width="1"/><path d="M -16.0 276.0 l 9 -3.5 l 0 7 z" fill="#857678"/><line x1="-16.0" y1="269.0" x2="-16.0" y2="283.0" stroke="#857678" stroke-width="1"/><path d="M 352.0 276.0 l -9 -3.5 l 0 7 z" fill="#857678"/><line x1="352.0" y1="269.0" x2="352.0" y2="283.0" stroke="#857678" stroke-width="1"/><text x="168.0" y="268.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="middle">blank width 368 mm (incl. glue flap)</text>
+          <line x1="176.0" y1="-114.0" x2="280.0" y2="-114.0" stroke="#857678" stroke-width="1"/><path d="M 176.0 -114.0 l 9 -3.5 l 0 7 z" fill="#857678"/><line x1="176.0" y1="-121.0" x2="176.0" y2="-107.0" stroke="#857678" stroke-width="1"/><path d="M 280.0 -114.0 l -9 -3.5 l 0 7 z" fill="#857678"/><line x1="280.0" y1="-121.0" x2="280.0" y2="-107.0" stroke="#857678" stroke-width="1"/><text x="228.0" y="-122.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="middle">panel 104 mm</text>
+          <line x1="396.0" y1="0.0" x2="396.0" y2="158.0" stroke="#857678" stroke-width="1"/><path d="M 396.0 0.0 l -3.5 9 l 7 0 z" fill="#857678"/><line x1="389.0" y1="0.0" x2="403.0" y2="0.0" stroke="#857678" stroke-width="1"/><path d="M 396.0 158.0 l -3.5 -9 l 7 0 z" fill="#857678"/><line x1="389.0" y1="158.0" x2="403.0" y2="158.0" stroke="#857678" stroke-width="1"/><text x="388.0" y="79.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="middle" transform="rotate(-90 388 79.0)">panel height 158 mm</text>
+          </g>
+          <g id="dl-legend" class="dl-plain" style="--dl-delay:1.80s">
+          <line x1="-16.0" y1="314.0" x2="28.0" y2="314.0" stroke="#8E1B2A" stroke-width="2.4"/>
+          <text x="36.0" y="318.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="start">Cut line</text>
+          <line x1="160.0" y1="314.0" x2="204.0" y2="314.0" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="8 6"/>
+          <text x="212.0" y="318.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="start">Fold / crease</text>
+          <line x1="370.0" y1="314.0" x2="414.0" y2="314.0" stroke="#857678" stroke-width="1" stroke-dasharray="3 4"/>
+          <text x="422.0" y="318.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="start">Bleed</text>
+          <rect x="520.0" y="307.0" width="44" height="14" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="1.3"/>
+          <text x="572.0" y="318.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#857678" text-anchor="start">Print area</text>
+          </g>
+          </g>
+        </svg>
 
       
         <figcaption>
-          A reverse tuck-end carton, dimensioned. Note the grain arrow: creases should run with
-          the grain, or the board cracks along the fold and the panel bows.
+          Illustrative example only — not a specification for your job. A reverse tuck-end
+          carton, dimensioned with example values. This teaching diagram uses its own colour key,
+          shown inside the drawing; colours can differ from the production-style examples on the
+          Structures page. Ask us about grain direction before approving the drawing.
         </figcaption>
       </figure>
 
@@ -309,64 +419,128 @@
     </div>
   </section>
 
+  <section class="section" id="send-checklist">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow">Before you send</p>
+        <h2>A five-minute pre-flight check</h2>
+        <p>
+          You do not need perfect artwork to ask for a quote. If you are sending files, these are
+          the things we check first — getting them right avoids a second round of emails.
+        </p>
+      </div>
+      <div class="grid grid--2">
+        <div class="card">
+          <h3>Dimensions: the three numbers</h3>
+          <ul class="facts">
+            <li><strong>Length × width × height</strong> — measure the product in its normal
+                orientation, in millimetres or inches, and say which unit you are using.</li>
+            <li><strong>Include what protrudes</strong> — a pump, cap, handle or cord adds to the
+                dimension it extends.</li>
+            <li><strong>Inside or outside?</strong> Say whether the numbers are the space the
+                product sits in (internal) or the finished box (external).</li>
+            <li><strong>More than one size?</strong> List each size separately — the minimum order
+                is 500 units per design and per size.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Artwork: bleed, crease and layers</h3>
+          <ul class="facts">
+            <li><strong>Bleed: 3 mm</strong> beyond the cut line on every printed edge.</li>
+            <li><strong>Crease lines: keep clear</strong> — do not run type or fine lines across a
+                fold; artwork that crosses a crease will crack.</li>
+            <li><strong>Dieline on its own layer</strong> — marked as cut and fold lines, separate
+                from the artwork.</li>
+            <li><strong>Spot colours</strong> — named as separate swatches, with the reference you
+                want us to match.</li>
+            <li><strong>Barcode and legal text</strong> — leave the EAN/UPC block and any market
+                labelling panels clear of folds and cut edges.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="mt-2">
+        <strong>How to send it:</strong> email
+        <a href="mailto:scott@dapperpack.com?subject=Packaging%20files">scott@dapperpack.com</a>
+        or use the <a href="contact.html">contact form</a>. If you have no dieline yet, a photo of
+        the product next to a ruler is enough to start.
+      </p>
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
-      <div class="split">
-        <div>
-          <p class="eyebrow">What happens next</p>
-          <h2>From your email to a sample</h2>
-          <ol class="steps">
-            <li>
-              <h3>You send the dimensions</h3>
-              <p>Quantity and finishing too, if you already know them.</p>
-            </li>
-            <li>
-              <h3>We draw the dieline and price the job</h3>
-              <p>Back within three working days, with the drawing attached so you can see what is
-                 being quoted.</p>
-            </li>
-            <li>
-              <h3>We adjust the structure</h3>
-              <p>Until the fit is right. This part is free, and it is where most problems are
-                 avoided.</p>
-            </li>
-            <li>
-              <h3>Sample, then production</h3>
-              <p><strong>White sample free, out in 7 days.</strong> A printed production sample is
-        in 10 days, about US$100 per structure, refunded against orders over 10,000 units. Courier is
-        on your account.
-                 Special materials and finishes can take longer.</p>
-            </li>
-          </ol>
-        </div>
-        <div>
+      <div class="section__head">
+        <p class="eyebrow">What happens next</p>
+        <h2>From your email to a sample</h2>
+      </div>
+      <ol class="steps steps--wide">
+                  <li>
+                    <h3>You send the dimensions</h3>
+                    <p>Quantity and finishing too, if you already know them.</p>
+                  </li>
+                  <li>
+                    <h3>We draw the dieline and price the job</h3>
+                    <p>We reply within three working days — usually with a question or two. Once the
+                       specification is complete, the quote and dieline follow within three working days,
+                       so you can see what is being quoted.</p>
+                  </li>
+                  <li>
+                    <h3>We adjust the structure</h3>
+                    <p>Until the fit is right. This part is free, and it is where most problems are
+                       avoided.</p>
+                  </li>
+                  <li>
+                    <h3>Sample, then production</h3>
+                    <p><strong>Free white sample; courier charges apply. We dispatch it within 7 days after we have confirmed the dimensions and structure needed.</strong>
+                       A printed production sample is about US$100 per structure; ask us to confirm the price and lead time for your job. Special materials and finishes can take longer. Ask us about sample-fee credit for larger orders.</p>
+                  </li>
+                </ol>
+      <div class="faq-block">
+        <div class="section__head">
           <p class="eyebrow">Common questions</p>
           <h2>Before you write</h2>
-          <dl class="spec">
-            <div>
-              <dt>Do you charge for the dieline?</dt>
-              <dd>No — structural design and the dieline are drawn at no charge.</dd>
-            </div>
-            <div>
-              <dt>What is the minimum order?</dt>
-              <dd>500 units per design and per size.</dd>
-            </div>
-            <div>
-              <dt>How long does a sample take?</dt>
-              <dd>White sample free, out in 7 days; longer for special materials or finishes. A
-                  printed production sample is about US$100 per structure, in 10 days, refunded against
-                  orders over 10,000 units. The courier is on your account.</dd>
-            </div>
-            <div>
-              <dt>How fast is a quote?</dt>
-              <dd>Within three working days of receiving the dimensions, quantity and finishing.</dd>
-            </div>
-            <div>
-              <dt>Can you work from our existing dieline?</dt>
-              <dd>Yes — send it and we will work from it, or adjust it where it does not suit the board or your packing line.</dd>
-            </div>
-          </dl>
         </div>
+        <dl class="spec">
+                    <div>
+                      <dt>Do you charge for the dieline?</dt>
+                      <dd>No — structural design and the dieline are drawn at no charge.</dd>
+                    </div>
+                    <div>
+                      <dt>What is the minimum order?</dt>
+                      <dd>500 units per design and per size.</dd>
+                    </div>
+                    <div>
+                      <dt>How long does a sample take?</dt>
+                      <dd>Free white sample, dispatched within 7 days after we have confirmed the dimensions
+                          and structure needed (courier charges apply); longer for special materials or
+                          finishes. A printed production sample is about US$100 per structure; ask us to
+                          confirm the price and lead time for your job.</dd>
+                    </div>
+                    <div>
+                      <dt>How fast is a quote?</dt>
+                      <dd>We reply within three working days of receiving your enquiry. Once the
+                          specification is complete — product dimensions, quantity, finishing and board —
+                          the quote and dieline follow within three working days. Working days are
+                          Monday–Friday, China Standard Time (UTC+8), excluding public holidays observed in
+                          mainland China.</dd>
+                    </div>
+                    <div>
+                      <dt>Can you work from our existing dieline?</dt>
+                      <dd>Yes — send it and we will work from it, or adjust it where it does not suit the board or your packing line.</dd>
+                    </div>
+                    <div>
+                      <dt>What bleed do you need on artwork?</dt>
+                      <dd>3 mm beyond the cut line, with type and fine lines kept clear of fold lines. If
+                          you have print-ready files, include the dieline on its own layer, marked as cut
+                          and fold lines.</dd>
+                    </div>
+                    <div>
+                      <dt>Can you print from a PDF with spot colours?</dt>
+                      <dd>Yes. Send vector PDF or AI with fonts outlined and images at final size, and
+                          name each spot colour as a separate swatch with the reference you want us to
+                          match.</dd>
+                    </div>
+                  </dl>
       </div>
     </div>
   </section>
@@ -410,8 +584,8 @@
         <address>
           Dongguan Chengcai Packaging Co., Ltd.<br>
           东莞市澄彩包装有限公司<br>
-          Bldg 3, 1–2F, Yumingxin Industrial Park,<br>
-          Tangxia, Dongguan, Guangdong, China
+          Registered address: Room 102, Building 3, No. 189 Jiangyuan Road, Tangxia, Dongguan, Guangdong, China<br>
+          Workshop: Bldg 3, 1–2F, Yumingxin Industrial Park, Tangxia, Dongguan, Guangdong, China
         </address>
       </div>
       <div>
@@ -419,6 +593,8 @@
         <ul>
           <li><a href="mailto:scott@dapperpack.com">scott@dapperpack.com</a></li>
           <li>Replies within three working days</li>
+          <li>The quote and dieline follow within three working days of a complete specification.</li>
+          <li class="small">Working days are Monday–Friday, China Standard Time (UTC+8), excluding public holidays observed in mainland China. A complete specification is the product dimensions, quantity, finishing and board.</li>
         </ul>
       </div>
       <div>

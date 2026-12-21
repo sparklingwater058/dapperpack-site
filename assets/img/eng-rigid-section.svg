@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 600" width="1180" height="600" role="img" aria-labelledby="ttl dsc">
-  <title id="ttl">Rigid lid-and-base box — structural section</title>
-  <desc id="dsc">Side section through a rigid lid-and-base box: hatched 2 mm greyboard core, the printed wrap turned in over the lid edge, the 28 mm lid depth, the internal cavity sized to the product with clearance, and overall dimensions.</desc>
+  <title id="ttl">Rigid lid-and-base box — illustrative example section</title>
+  <desc id="dsc">Illustrative example only; not to scale and not a specification. Side section through a rigid lid-and-base box showing a hatched greyboard core, the printed wrap turned in over the lid edge, example dimensions for the lid and cavity, and overall dimensions. Actual board, wrap and finished dimensions are confirmed for each job.</desc>
   <g transform="translate(397.5,186.9)">
   <rect x="0.0" y="102.0" width="258.4" height="115.6" fill="#F7F4EF" stroke="#8E1B2A" stroke-width="2.2"/>
   <rect x="6.8" y="102.0" width="244.79999999999998" height="108.8" fill="#FFFFFF" stroke="#8E1B2A" stroke-width="1.1" stroke-dasharray="4 3"/>

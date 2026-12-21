@@ -1,3 +1,54 @@
+# Dapper Pack robots.txt — policy D-SEO-4 (approved 2026-12-20)
+# Official bot documentation checked 2026-12-20 (see release evidence).
+# Search, citation and user-initiated agents: allowed.
+# Model-training crawlers: disallowed. robots.txt only guides compliant crawlers
+# and cannot withdraw content already crawled.
+
+# OpenAI: OAI-SearchBot (ChatGPT search) and ChatGPT-User (user-initiated) allowed; GPTBot (training) blocked.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity: search index and user-initiated agents allowed.
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic: search and user-initiated agents allowed; ClaudeBot (training) blocked.
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Google: Googlebot remains crawlable. Google-Extended is a product token, not a
+# separate crawler; allowing it keeps Google's AI training/grounding default on
+# (it does not affect Google Search inclusion or ranking).
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Microsoft Bing search crawler.
+User-agent: Bingbot
+Allow: /
+
+# Training-only crawlers: blocked.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+# Everything else follows the site's existing default-allow rule.
 User-agent: *
 Allow: /
 
