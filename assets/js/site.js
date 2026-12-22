@@ -94,11 +94,9 @@ from = new URLSearchParams(window.location.search).get('from') || '';
 postHit(hitPayload(from, hostnameOf(document.referrer)));
 } catch (err) {   }
 }
-if (document.readyState === 'complete') {
-sendHit();
-} else {
-window.addEventListener('load', sendHit);
-}
+/* T009 STOP-LOSS CANDIDATE A (2026-12-22): automatic pageview dispatch disabled.
+   No sendHit() on load. Navigation/print/copy/year behaviour above is unchanged.
+   NOT APPROVED FOR RELEASE. */
 if (HIT_HOSTS.indexOf(window.location.hostname) === -1) {
 window.__dapperpackBeaconTest = function (origin, nonce) {
 try {
